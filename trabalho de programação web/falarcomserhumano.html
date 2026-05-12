@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conexão Humana | Porto Seguro</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        :root {
+            --warm-bg: #fffcf2;
+            --soft-brown: #403d39;
+            --heart-red: #eb5e28;
+        }
+
+        body {
+            margin: 0;
+            background: var(--warm-bg);
+            color: var(--soft-brown);
+            font-family: 'Georgia', serif; /* Fonte serifada passa mais calma e seriedade */
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+        }
+
+        .welcome-msg {
+            text-align: center;
+            padding: 40px 20px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .status-card {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            text-align: center;
+            border: 1px solid #ccc5b9;
+            margin: 20px;
+        }
+
+        .waiting-animation {
+            width: 50px;
+            height: 50px;
+            border: 5px solid #ccc5b9;
+            border-top-color: var(--heart-red);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 20px auto;
+        }
+
+        @keyframes spin { to { transform: rotate(360deg); } }
+
+        .btn-return {
+            margin-top: 30px;
+            padding: 10px 20px;
+            border: 1px solid var(--soft-brown);
+            background: transparent;
+            cursor: pointer;
+            text-decoration: none;
+            color: inherit;
+            display: inline-block;
+        }
+
+        .human-notice {
+            background: #fff3cd;
+            padding: 15px;
+            border-radius: 5px;
+            font-size: 0.9rem;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="welcome-msg">
+    <h1>Olá, que bom que você chamou.</h1>
+    <p>Eu sou um ser humano real, assim como você. Estou me preparando para te ouvir com toda atenção e carinho que você merece.</p>
+</div>
+
+<div class="status-card">
+    <h3>Buscando conexão...</h3>
+    <div class="waiting-animation"></div>
+    <p>Estou terminando um atendimento ou me preparando. Por favor, não saia da página, eu não vou demorar.</p>
+    
+    <div class="human-notice">
+        "Cada vida é um universo inteiro. Obrigado por confiar em mim para caminhar um pouco no seu."
+    </div>
+</div>
+
+<div style="text-align: center;">
+    <p>Enquanto aguarda, tente respirar fundo 3 vezes.</p>
+    <a href="index.html" class="btn-menu">Retornar ao Menu Principal</a>
+</div>
+
+</body>
+</html>
